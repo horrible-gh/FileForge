@@ -348,4 +348,4 @@ The goal is to provide a file layer that is understandable, controllable, and ea
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
